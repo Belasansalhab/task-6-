@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+            <div class="textandlogo">
+                <div class="box"><b>P</b></div>
+                <div class="text">
+                    <h1>Papyrus</h1>
+                    <h5>Online bookstore · stored locally</h5>
+                </div>
+            </div>
+            <div class="box">
+                <button class="nav-btn active-button">Store</button>
+                <button class="nav-btn">Admin panel</button>
+            </div>
+        </nav>
+        <div class="hero">
+            
+                <div class="text">
+                        <h1>Welcome to Papyrus Electronic library</h1>
+                        <h2>Your choice is better to buy books electronically and easy</h2>
+                        
+                </div>
+                <div class="textandbox">
+                    <p>Browse Books</p>
+                        <span>Search by title, filter by genre, and sort by price.</span>
+                    <div class="box">
+                        <p id="bookCount">7</p>
+                        <p><span>books available</span></p>
+                    </div>
+                </div>
+        </div>
+        <main>
+            <section class="container">
+                <div class="search-box" id="searchInput" >
+                    
+                    <input type="search" id="searchinput" placeholder="search books by title...">
+                </div>
+                <div class="btn-group" id="btn-Group">
+                    <button class="btn active-btn"  data-category="All">All</button>
+                    <button class="btn" data-category="History">History</button>
+                    <button class="btn" data-category="Classics">Classics</button>
+                    <button class="btn" data-category="Science">Science</button>
+                    <button class="btn" data-category="Self-Help">Self-Help</button>
+                    <button class="btn" data-category="Fantasy">Fantasy</button>
+                </div> 
+                <div class="sort-box">
+                    <select name="sort" id="sortSelect" class="sort-select">
+                        <option value="default">Default order</option>
+                        <option value="AtoZ">Alphabetical (A-Z)</option>
+                        <option value="ZtoA">Alphabetical (Z-A)</option>
+                        <option value="priceLowHigh">Price: Low to High</option>
+                        <option value="priceHighLow">Price: High to Low</option>
+                    </select>
+                </div>
+                <div class="books-grid" id="booksGrid"></div>
+            </section>
+            <section class="slider">
+                <div class="slide">
+                    <a href="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1678253947i/80239218.jpg">
+                        <img src="https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1678253947i/80239218.jpg" alt="book-image">
+                    </a>
+                    <h2>The Little Prince</h2>
+                    <h4>Antoine de Saint-Exupéry</h4>
+                    <div class="info">
+                        <p>$9.50</p>
+                        <span>Classics</span>
+                    </div>
+
+                </div>
+                <div class="slide">
+                    <a href="https://tse3.mm.bing.net/th/id/OIP.OOuK9KqMyA_kUMF3_LDv-QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.OOuK9KqMyA_kUMF3_LDv-QAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="book-image">
+                    </a>
+                    <h2>Atomic Habits</h2>
+                    <h4>James Clear</h4>
+                    <div class="info">
+                        <p>$16.00</p>
+                        <span>Self-Help</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <a href="https://cdn.kobo.com/book-images/656aba0c-e1e7-49d2-af70-e07be17007f0/1200/1200/False/a-brief-history-of-time.jpg">
+                        <img src="https://cdn.kobo.com/book-images/656aba0c-e1e7-49d2-af70-e07be17007f0/1200/1200/False/a-brief-history-of-time.jpg" alt="book-image">
+                    </a>
+                    <h2>A Brief History of Time</h2>
+                    <h4>Stephen Hawking</h4>
+                    <div class="info">
+                        <p>$18.50</p>
+                        <span>Science</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <a href="https://th.bing.com/th/id/OIP.ZYqBjPOQORWQNe5KPXoG5gHaLG?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+                        <img src="https://th.bing.com/th/id/OIP.ZYqBjPOQORWQNe5KPXoG5gHaLG?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="book-image">
+                    </a>
+                    <h2>The Subtle Art of Not Giving </h2>
+                    <h4>Mark Manson</h4>
+                    <div class="info">
+                        <p>$15.25</p>
+                        <span>Self-Help</span>
+                    </div>
+                </div>
+                <div class="slide">
+                    <a href="https://0.academia-photos.com/attachment_thumbnails/105031286/mini_magick20230816-1-pjk72.png?1692145087">
+                        <img src="https://0.academia-photos.com/attachment_thumbnails/105031286/mini_magick20230816-1-pjk72.png?1692145087" alt="book-image">
+                    </a>
+                    <h2>Season of Migration to the North</h2>
+                    <h4>Tayeb Salih</h4>
+                    <div class="info">
+                        <p>$12.75</p>
+                        <span>Fantasy</span>
+                    </div>
+                </div>
+                <div class="slide"><a href="https://tse3.mm.bing.net/th/id/OIP.W_p5KhSwUQdq6TdEjm79ZAHaLC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+                        <img src="https://tse3.mm.bing.net/th/id/OIP.W_p5KhSwUQdq6TdEjm79ZAHaLC?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="book-image">
+                    </a>
+                    <h2>Sapiens: A Brief History of Humankind</h2>
+                    <h4>Yuval Noah Harari</h4>
+                    <div class="info">
+                        <p>$15.00</p>
+                        <span>History</span>
+                    </div></div>
+                <div class="slide"><a href="https://cdn2.penguin.com.au/covers/original/9780099554790.jpg">
+                        <img src="https://cdn2.penguin.com.au/covers/original/9780099554790.jpg" alt="book-image">
+                    </a>
+                    <h2>The Night Circus</h2>
+                    <h4>Erin Morgenstern</h4>
+                    <div class="info">
+                        <p>$13.40</p>
+                        <span>Fantasy</span>
+                    </div></div>
+                <div class="arrows">
+                    <button id="left"><i class="fa-solid fa-arrow-left"></i></button>
+                    <button id="right"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>All rights to copying and printing are reserved in our online bookstore / Papyrus /</p>
+        </footer>
+        <script src="./assets/js/script.js"></script>
+        <script src="./assets/js/global.js"></script>
+</body>
+</html>

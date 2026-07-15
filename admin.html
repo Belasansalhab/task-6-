@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/admin.css">
+    <link rel="stylesheet" href="./assets/css/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+            <div class="textandlogo">
+                <div class="box"><b>A</b></div>
+                <div class="text">
+                    <h1>Anees</h1>
+                    <h5>Online bookstore · stored locally</h5>
+                </div>
+            </div>
+            <div class="box">
+                <button class="nav-btn">Store</button>
+                <button class="nav-btn active-button">Admin panel</button>
+            </div>
+        </nav>
+        <div class="start">
+            <h1>Admin Panel</h1>
+            <h5>Add new books, or edit and remove existing ones — changes save instantly.</h5>
+        </div>
+        <div class="container">
+            <form action="">
+                <h2>Add New Book</h2>
+                <h5>Fill in the details, then save.</h5>
+                <p>Book Title</p>
+                <input type="text" id="title" name="title" placeholder="e.g. One Hundred Years Of Solitude">
+                <p>Author</p>
+                <input type="text" id="Authorname" name="Authorname" placeholder="e.g. Gabrial">
+                <div class="priceandgenre">
+                    <div class="price">
+                        <p>Price ($)</p>
+                    <input type="number" id="price" name="price" placeholder="0.00">
+                    </div>
+                    <div class="genre">
+                        <label for="Category" id="categoryInput">Category</label>
+                    <select name="Category" id="Category">
+                        <option value="Classics">Classics</option>
+                        <option value="Self-Help">Self-Help</option>
+                        <option value="Science">Science</option>
+                        <option value="Fantasy">Fantasy</option>
+                        <option value="History">History</option>
+                    </select>
+                    </div>
+                </div>
+                <label for="website">Cover Image URL</label>
+                <input type="url" id="website" name="website" placeholder="http://example....">
+                <div class="box">
+                    <p>No cover yet</p>
+                </div>
+                <button type="submit">Save Book</button>
+            </form>
+            <table>
+                    <thead>
+                        <tr>
+                        <th>Title</th>
+                        <th>Image</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Modifications</th>
+                        </tr>
+                    </thead>
+                    <tbody id="booksTableBody"></tbody>
+            </table>
+        </div>
+
+    <script src="./assets/js/admin.js"></script>
+    <script src="./assets/js/global.js"></script>
+</body>
+</html>
